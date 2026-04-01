@@ -1,0 +1,189 @@
+{
+  "analysis": {
+    "total_detections": 13,
+    "waste_count": 1,
+    "class_counts": {
+      "boat": 12,
+      "bottle": 1
+    },
+    "waste_class_counts": {
+      "bottle": 1
+    },
+    "context_class_counts": {
+      "boat": 12
+    },
+    "image_area": 409600,
+    "density": 2.44e-06,
+    "density_per_mp": 2.44,
+    "pollution_level": "Low",
+    "risk_level": "Low",
+    "dominant_waste_class": "bottle",
+    "average_confidence": 0.4906,
+    "insights": [
+      "Area shows limited visible waste, but continued monitoring is recommended."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.8255992531776428,
+      "bbox": [
+        0,
+        0,
+        246,
+        188
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.6885004639625549,
+      "bbox": [
+        200,
+        6,
+        496,
+        234
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.6174731850624084,
+      "bbox": [
+        318,
+        6,
+        498,
+        237
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.544757604598999,
+      "bbox": [
+        1,
+        0,
+        248,
+        111
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.5424723625183105,
+      "bbox": [
+        509,
+        60,
+        640,
+        197
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.5259517431259155,
+      "bbox": [
+        197,
+        0,
+        620,
+        228
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.5075921416282654,
+      "bbox": [
+        200,
+        0,
+        355,
+        204
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.4974783957004547,
+      "bbox": [
+        390,
+        34,
+        496,
+        244
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.3977980613708496,
+      "bbox": [
+        42,
+        0,
+        362,
+        204
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.3788588047027588,
+      "bbox": [
+        501,
+        61,
+        640,
+        369
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.2950540781021118,
+      "bbox": [
+        290,
+        7,
+        640,
+        235
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.2945385277271271,
+      "bbox": [
+        506,
+        60,
+        638,
+        255
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.2615150511264801,
+      "bbox": [
+        208,
+        488,
+        254,
+        535
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\001253_jpg_jpg.rf.e08MSntE1wXAQXWSWilc_detected.jpg",
+    "heatmap_image": "outputs\\001253_jpg_jpg.rf.e08MSntE1wXAQXWSWilc_heatmap.jpg"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "analysis": {
+    "total_detections": 7,
+    "waste_count": 3,
+    "class_counts": {
+      "boat": 4,
+      "plastic bag": 2,
+      "bottle": 1
+    },
+    "waste_class_counts": {
+      "plastic bag": 2,
+      "bottle": 1
+    },
+    "context_class_counts": {
+      "boat": 4
+    },
+    "image_area": 409600,
+    "density": 7.32e-06,
+    "density_per_mp": 7.32,
+    "pollution_level": "Low",
+    "risk_level": "Low",
+    "dominant_waste_class": "plastic bag",
+    "average_confidence": 0.3962,
+    "insights": [
+      "Plastic debris is the dominant visible waste type."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.49857646226882935,
+      "bbox": [
+        110,
+        0,
+        549,
+        123
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.46696266531944275,
+      "bbox": [
+        368,
+        0,
+        554,
+        118
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.45318496227264404,
+      "bbox": [
+        400,
+        324,
+        526,
+        375
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.4107489287853241,
+      "bbox": [
+        308,
+        0,
+        540,
+        124
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.35831576585769653,
+      "bbox": [
+        124,
+        440,
+        185,
+        488
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.33541762828826904,
+      "bbox": [
+        113,
+        434,
+        189,
+        491
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.2500721514225006,
+      "bbox": [
+        355,
+        0,
+        566,
+        82
+      ],
+      "is_waste": false
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\001146_jpg.rf.GzWIbQdGWv0hunD4Aohr_detected.jpg",
+    "heatmap_image": "outputs\\001146_jpg.rf.GzWIbQdGWv0hunD4Aohr_heatmap.jpg"
+  }
+}

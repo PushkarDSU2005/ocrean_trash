@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['boat', 'bottle', 'can', 'fish', 'plastic bag', 'trash']
+
+roboflow:
+  workspace: adaya-hack
+  project: adaya-hack
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/adaya-hack/adaya-hack/dataset

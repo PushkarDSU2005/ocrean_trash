@@ -1,0 +1,66 @@
+{
+  "analysis": {
+    "total_detections": 3,
+    "waste_count": 0,
+    "class_counts": {
+      "boat": 3
+    },
+    "waste_class_counts": {},
+    "context_class_counts": {
+      "boat": 3
+    },
+    "image_area": 409600,
+    "density": 0.0,
+    "density_per_mp": 0.0,
+    "pollution_level": "Low",
+    "risk_level": "Low",
+    "dominant_waste_class": "None",
+    "average_confidence": 0.4449,
+    "insights": [
+      "Area shows limited visible waste, but continued monitoring is recommended."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.5784792304039001,
+      "bbox": [
+        458,
+        54,
+        640,
+        118
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.429034948348999,
+      "bbox": [
+        0,
+        0,
+        358,
+        221
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.3272115886211395,
+      "bbox": [
+        260,
+        77,
+        493,
+        180
+      ],
+      "is_waste": false
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\001321_jpg.rf.ZjUgNoVpgoa6OfjmgXx2_detected.jpg",
+    "heatmap_image": "outputs\\001321_jpg.rf.ZjUgNoVpgoa6OfjmgXx2_heatmap.jpg"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "analysis": {
+    "total_detections": 0,
+    "waste_count": 0,
+    "class_counts": {},
+    "waste_class_counts": {},
+    "context_class_counts": {},
+    "image_area": 307200,
+    "density": 0.0,
+    "density_per_mp": 0.0,
+    "pollution_level": "Low",
+    "risk_level": "Low",
+    "dominant_waste_class": "None",
+    "average_confidence": 0.0,
+    "insights": [
+      "Area shows limited visible waste, but continued monitoring is recommended."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [],
+  "saved_files": {
+    "annotated_image": "outputs\\webcam\\frame_00780_detected.jpg",
+    "heatmap_image": "outputs\\webcam\\frame_00780_heatmap.jpg"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "analysis": {
+    "total_detections": 3,
+    "waste_count": 3,
+    "class_counts": {
+      "bottle": 3
+    },
+    "waste_class_counts": {
+      "bottle": 3
+    },
+    "context_class_counts": {},
+    "image_area": 409600,
+    "density": 7.32e-06,
+    "density_per_mp": 7.32,
+    "pollution_level": "Low",
+    "risk_level": "Low",
+    "dominant_waste_class": "bottle",
+    "average_confidence": 0.4951,
+    "insights": [
+      "Plastic debris is the dominant visible waste type."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.8243210315704346,
+      "bbox": [
+        229,
+        13,
+        598,
+        362
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.371914803981781,
+      "bbox": [
+        264,
+        22,
+        601,
+        471
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.28898972272872925,
+      "bbox": [
+        352,
+        13,
+        603,
+        387
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\00011680_jpg.rf.QIzSAXpMQPbg3dtG7lJM_detected.jpg",
+    "heatmap_image": "outputs\\00011680_jpg.rf.QIzSAXpMQPbg3dtG7lJM_heatmap.jpg"
+  }
+}

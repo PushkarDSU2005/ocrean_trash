@@ -1,0 +1,42 @@
+{
+  "analysis": {
+    "total_detections": 1,
+    "waste_count": 1,
+    "class_counts": {
+      "plastic bag": 1
+    },
+    "waste_class_counts": {
+      "plastic bag": 1
+    },
+    "context_class_counts": {},
+    "image_area": 409600,
+    "density": 2.44e-06,
+    "density_per_mp": 2.44,
+    "pollution_level": "Low",
+    "risk_level": "Low",
+    "dominant_waste_class": "plastic bag",
+    "average_confidence": 0.4197,
+    "insights": [
+      "Area shows limited visible waste, but continued monitoring is recommended."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.4197438657283783,
+      "bbox": [
+        174,
+        517,
+        312,
+        586
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\001152_jpg_jpg.rf.zFKgXMcoNpitsu4604EL_detected.jpg",
+    "heatmap_image": "outputs\\001152_jpg_jpg.rf.zFKgXMcoNpitsu4604EL_heatmap.jpg"
+  }
+}

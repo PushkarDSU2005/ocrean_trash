@@ -1,0 +1,104 @@
+{
+  "analysis": {
+    "total_detections": 6,
+    "waste_count": 6,
+    "class_counts": {
+      "plastic bag": 3,
+      "bottle": 3
+    },
+    "waste_class_counts": {
+      "plastic bag": 3,
+      "bottle": 3
+    },
+    "context_class_counts": {},
+    "image_area": 409600,
+    "density": 1.465e-05,
+    "density_per_mp": 14.65,
+    "pollution_level": "Medium",
+    "risk_level": "Medium",
+    "dominant_waste_class": "plastic bag",
+    "average_confidence": 0.4233,
+    "insights": [
+      "High plastic pollution detected across the scene."
+    ],
+    "summary": "Area shows moderate marine pollution and should be prioritized for cleanup."
+  },
+  "detections": [
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.5440405607223511,
+      "bbox": [
+        314,
+        348,
+        500,
+        487
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.4904896318912506,
+      "bbox": [
+        317,
+        394,
+        500,
+        483
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.46699896454811096,
+      "bbox": [
+        242,
+        223,
+        305,
+        256
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.39330074191093445,
+      "bbox": [
+        235,
+        347,
+        495,
+        487
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.3778584599494934,
+      "bbox": [
+        229,
+        127,
+        408,
+        170
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.26688241958618164,
+      "bbox": [
+        159,
+        203,
+        215,
+        225
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\001074_jpg.rf.FPMIXmR02kGyXyCZCntZ_detected.jpg",
+    "heatmap_image": "outputs\\001074_jpg.rf.FPMIXmR02kGyXyCZCntZ_heatmap.jpg"
+  }
+}

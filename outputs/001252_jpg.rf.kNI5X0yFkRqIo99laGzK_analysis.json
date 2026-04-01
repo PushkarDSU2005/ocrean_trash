@@ -1,0 +1,213 @@
+{
+  "analysis": {
+    "total_detections": 15,
+    "waste_count": 1,
+    "class_counts": {
+      "boat": 14,
+      "bottle": 1
+    },
+    "waste_class_counts": {
+      "bottle": 1
+    },
+    "context_class_counts": {
+      "boat": 14
+    },
+    "image_area": 409600,
+    "density": 2.44e-06,
+    "density_per_mp": 2.44,
+    "pollution_level": "Low",
+    "risk_level": "Low",
+    "dominant_waste_class": "bottle",
+    "average_confidence": 0.4807,
+    "insights": [
+      "Area shows limited visible waste, but continued monitoring is recommended."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.7809025049209595,
+      "bbox": [
+        326,
+        43,
+        485,
+        254
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.7596020698547363,
+      "bbox": [
+        0,
+        0,
+        244,
+        197
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.7129071354866028,
+      "bbox": [
+        198,
+        34,
+        481,
+        253
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.6186122894287109,
+      "bbox": [
+        496,
+        77,
+        640,
+        232
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.6037755012512207,
+      "bbox": [
+        198,
+        2,
+        351,
+        222
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.5077115297317505,
+      "bbox": [
+        394,
+        47,
+        485,
+        258
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.4823071360588074,
+      "bbox": [
+        29,
+        0,
+        352,
+        220
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.47038325667381287,
+      "bbox": [
+        491,
+        79,
+        640,
+        307
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.40655773878097534,
+      "bbox": [
+        489,
+        77,
+        640,
+        408
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.3964003026485443,
+      "bbox": [
+        198,
+        1,
+        417,
+        227
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.3491804003715515,
+      "bbox": [
+        1,
+        0,
+        246,
+        115
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.3442699611186981,
+      "bbox": [
+        321,
+        42,
+        640,
+        254
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.2657639980316162,
+      "bbox": [
+        550,
+        88,
+        639,
+        340
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.2609313726425171,
+      "bbox": [
+        0,
+        0,
+        227,
+        347
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.2509823143482208,
+      "bbox": [
+        198,
+        504,
+        246,
+        550
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\001252_jpg.rf.kNI5X0yFkRqIo99laGzK_detected.jpg",
+    "heatmap_image": "outputs\\001252_jpg.rf.kNI5X0yFkRqIo99laGzK_heatmap.jpg"
+  }
+}

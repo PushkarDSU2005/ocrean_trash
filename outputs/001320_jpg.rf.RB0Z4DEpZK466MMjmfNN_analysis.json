@@ -1,0 +1,102 @@
+{
+  "analysis": {
+    "total_detections": 6,
+    "waste_count": 0,
+    "class_counts": {
+      "boat": 6
+    },
+    "waste_class_counts": {},
+    "context_class_counts": {
+      "boat": 6
+    },
+    "image_area": 409600,
+    "density": 0.0,
+    "density_per_mp": 0.0,
+    "pollution_level": "Low",
+    "risk_level": "Low",
+    "dominant_waste_class": "None",
+    "average_confidence": 0.4043,
+    "insights": [
+      "Area shows limited visible waste, but continued monitoring is recommended."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.5818950533866882,
+      "bbox": [
+        314,
+        60,
+        555,
+        166
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.48678070306777954,
+      "bbox": [
+        0,
+        17,
+        178,
+        120
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.44974085688591003,
+      "bbox": [
+        390,
+        59,
+        577,
+        162
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.36883488297462463,
+      "bbox": [
+        0,
+        3,
+        564,
+        202
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.27992743253707886,
+      "bbox": [
+        0,
+        3,
+        387,
+        206
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.2585557699203491,
+      "bbox": [
+        0,
+        27,
+        212,
+        108
+      ],
+      "is_waste": false
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\001320_jpg.rf.RB0Z4DEpZK466MMjmfNN_detected.jpg",
+    "heatmap_image": "outputs\\001320_jpg.rf.RB0Z4DEpZK466MMjmfNN_heatmap.jpg"
+  }
+}

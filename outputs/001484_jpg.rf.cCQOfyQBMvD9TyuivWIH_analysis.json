@@ -1,0 +1,92 @@
+{
+  "analysis": {
+    "total_detections": 5,
+    "waste_count": 5,
+    "class_counts": {
+      "bottle": 3,
+      "plastic bag": 2
+    },
+    "waste_class_counts": {
+      "bottle": 3,
+      "plastic bag": 2
+    },
+    "context_class_counts": {},
+    "image_area": 409600,
+    "density": 1.221e-05,
+    "density_per_mp": 12.21,
+    "pollution_level": "Medium",
+    "risk_level": "Medium",
+    "dominant_waste_class": "bottle",
+    "average_confidence": 0.3526,
+    "insights": [
+      "High plastic pollution detected across the scene."
+    ],
+    "summary": "Area shows moderate marine pollution and should be prioritized for cleanup."
+  },
+  "detections": [
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.4641112685203552,
+      "bbox": [
+        104,
+        302,
+        171,
+        365
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.35738977789878845,
+      "bbox": [
+        167,
+        223,
+        235,
+        279
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.3427610993385315,
+      "bbox": [
+        106,
+        307,
+        159,
+        361
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.3293485641479492,
+      "bbox": [
+        170,
+        228,
+        226,
+        274
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.26923486590385437,
+      "bbox": [
+        252,
+        234,
+        277,
+        285
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\001484_jpg.rf.cCQOfyQBMvD9TyuivWIH_detected.jpg",
+    "heatmap_image": "outputs\\001484_jpg.rf.cCQOfyQBMvD9TyuivWIH_heatmap.jpg"
+  }
+}

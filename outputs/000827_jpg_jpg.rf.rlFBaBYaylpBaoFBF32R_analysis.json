@@ -1,0 +1,143 @@
+{
+  "analysis": {
+    "total_detections": 9,
+    "waste_count": 9,
+    "class_counts": {
+      "trash": 6,
+      "bottle": 2,
+      "plastic bag": 1
+    },
+    "waste_class_counts": {
+      "trash": 6,
+      "bottle": 2,
+      "plastic bag": 1
+    },
+    "context_class_counts": {},
+    "image_area": 409600,
+    "density": 2.197e-05,
+    "density_per_mp": 21.97,
+    "pollution_level": "Medium",
+    "risk_level": "High",
+    "dominant_waste_class": "trash",
+    "average_confidence": 0.4179,
+    "insights": [
+      "Plastic debris is the dominant visible waste type.",
+      "Severe waste accumulation detected in the monitored area."
+    ],
+    "summary": "Area shows moderate marine pollution and should be prioritized for cleanup."
+  },
+  "detections": [
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.7000588178634644,
+      "bbox": [
+        240,
+        502,
+        304,
+        550
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.457767128944397,
+      "bbox": [
+        197,
+        475,
+        225,
+        511
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.4341525137424469,
+      "bbox": [
+        81,
+        499,
+        168,
+        545
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.4171379804611206,
+      "bbox": [
+        179,
+        380,
+        284,
+        449
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.41558638215065,
+      "bbox": [
+        315,
+        470,
+        387,
+        587
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.3904391825199127,
+      "bbox": [
+        0,
+        0,
+        536,
+        368
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.3686785101890564,
+      "bbox": [
+        23,
+        473,
+        61,
+        514
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.2942790687084198,
+      "bbox": [
+        23,
+        472,
+        60,
+        514
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.2832890748977661,
+      "bbox": [
+        0,
+        1,
+        431,
+        451
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\000827_jpg_jpg.rf.rlFBaBYaylpBaoFBF32R_detected.jpg",
+    "heatmap_image": "outputs\\000827_jpg_jpg.rf.rlFBaBYaylpBaoFBF32R_heatmap.jpg"
+  }
+}

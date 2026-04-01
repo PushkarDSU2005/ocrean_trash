@@ -1,0 +1,105 @@
+{
+  "analysis": {
+    "total_detections": 6,
+    "waste_count": 6,
+    "class_counts": {
+      "trash": 4,
+      "plastic bag": 2
+    },
+    "waste_class_counts": {
+      "trash": 4,
+      "plastic bag": 2
+    },
+    "context_class_counts": {},
+    "image_area": 409600,
+    "density": 1.465e-05,
+    "density_per_mp": 14.65,
+    "pollution_level": "Medium",
+    "risk_level": "High",
+    "dominant_waste_class": "trash",
+    "average_confidence": 0.4736,
+    "insights": [
+      "Plastic debris is the dominant visible waste type.",
+      "Severe waste accumulation detected in the monitored area."
+    ],
+    "summary": "Area shows moderate marine pollution and should be prioritized for cleanup."
+  },
+  "detections": [
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.6077510714530945,
+      "bbox": [
+        46,
+        425,
+        110,
+        463
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.5670891404151917,
+      "bbox": [
+        69,
+        425,
+        110,
+        463
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.5416997075080872,
+      "bbox": [
+        358,
+        509,
+        422,
+        558
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.46975308656692505,
+      "bbox": [
+        321,
+        470,
+        346,
+        510
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.38989078998565674,
+      "bbox": [
+        294,
+        361,
+        405,
+        460
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.26550164818763733,
+      "bbox": [
+        198,
+        493,
+        289,
+        535
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\000826_jpg.rf.YHVQt0ai16axStpp1In5_detected.jpg",
+    "heatmap_image": "outputs\\000826_jpg.rf.YHVQt0ai16axStpp1In5_heatmap.jpg"
+  }
+}

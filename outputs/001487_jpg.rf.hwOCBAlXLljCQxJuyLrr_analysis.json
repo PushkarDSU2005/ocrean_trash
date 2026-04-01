@@ -1,0 +1,95 @@
+{
+  "analysis": {
+    "total_detections": 5,
+    "waste_count": 5,
+    "class_counts": {
+      "plastic bag": 2,
+      "bottle": 2,
+      "trash": 1
+    },
+    "waste_class_counts": {
+      "plastic bag": 2,
+      "bottle": 2,
+      "trash": 1
+    },
+    "context_class_counts": {},
+    "image_area": 409600,
+    "density": 1.221e-05,
+    "density_per_mp": 12.21,
+    "pollution_level": "Medium",
+    "risk_level": "High",
+    "dominant_waste_class": "plastic bag",
+    "average_confidence": 0.3994,
+    "insights": [
+      "Plastic debris is the dominant visible waste type.",
+      "Severe waste accumulation detected in the monitored area."
+    ],
+    "summary": "Area shows moderate marine pollution and should be prioritized for cleanup."
+  },
+  "detections": [
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.545315146446228,
+      "bbox": [
+        158,
+        269,
+        221,
+        330
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.4511391818523407,
+      "bbox": [
+        349,
+        1,
+        640,
+        91
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.3990245759487152,
+      "bbox": [
+        217,
+        188,
+        278,
+        237
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.32765746116638184,
+      "bbox": [
+        160,
+        275,
+        210,
+        332
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.27379968762397766,
+      "bbox": [
+        217,
+        193,
+        272,
+        230
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\001487_jpg.rf.hwOCBAlXLljCQxJuyLrr_detected.jpg",
+    "heatmap_image": "outputs\\001487_jpg.rf.hwOCBAlXLljCQxJuyLrr_heatmap.jpg"
+  }
+}

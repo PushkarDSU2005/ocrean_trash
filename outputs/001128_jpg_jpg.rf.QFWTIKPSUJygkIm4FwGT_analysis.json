@@ -1,0 +1,56 @@
+{
+  "analysis": {
+    "total_detections": 2,
+    "waste_count": 2,
+    "class_counts": {
+      "trash": 1,
+      "bottle": 1
+    },
+    "waste_class_counts": {
+      "trash": 1,
+      "bottle": 1
+    },
+    "context_class_counts": {},
+    "image_area": 409600,
+    "density": 4.88e-06,
+    "density_per_mp": 4.88,
+    "pollution_level": "Low",
+    "risk_level": "High",
+    "dominant_waste_class": "trash",
+    "average_confidence": 0.5665,
+    "insights": [
+      "Severe waste accumulation detected in the monitored area."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.7861901521682739,
+      "bbox": [
+        261,
+        348,
+        343,
+        406
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.34682586789131165,
+      "bbox": [
+        262,
+        349,
+        342,
+        404
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\001128_jpg_jpg.rf.QFWTIKPSUJygkIm4FwGT_detected.jpg",
+    "heatmap_image": "outputs\\001128_jpg_jpg.rf.QFWTIKPSUJygkIm4FwGT_heatmap.jpg"
+  }
+}

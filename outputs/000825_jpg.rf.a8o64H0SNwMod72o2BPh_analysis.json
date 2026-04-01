@@ -1,0 +1,225 @@
+{
+  "analysis": {
+    "total_detections": 16,
+    "waste_count": 1,
+    "class_counts": {
+      "boat": 15,
+      "plastic bag": 1
+    },
+    "waste_class_counts": {
+      "plastic bag": 1
+    },
+    "context_class_counts": {
+      "boat": 15
+    },
+    "image_area": 409600,
+    "density": 2.44e-06,
+    "density_per_mp": 2.44,
+    "pollution_level": "Low",
+    "risk_level": "Low",
+    "dominant_waste_class": "plastic bag",
+    "average_confidence": 0.422,
+    "insights": [
+      "Area shows limited visible waste, but continued monitoring is recommended."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.7058407664299011,
+      "bbox": [
+        214,
+        110,
+        305,
+        220
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.6905487775802612,
+      "bbox": [
+        424,
+        122,
+        583,
+        226
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.5944799780845642,
+      "bbox": [
+        217,
+        111,
+        304,
+        267
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.5122706294059753,
+      "bbox": [
+        87,
+        0,
+        633,
+        249
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.48923036456108093,
+      "bbox": [
+        0,
+        0,
+        91,
+        96
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.44140300154685974,
+      "bbox": [
+        0,
+        92,
+        183,
+        380
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.43625038862228394,
+      "bbox": [
+        89,
+        0,
+        229,
+        94
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.41371023654937744,
+      "bbox": [
+        218,
+        29,
+        286,
+        72
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.3712971806526184,
+      "bbox": [
+        474,
+        140,
+        638,
+        247
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.3694416880607605,
+      "bbox": [
+        0,
+        12,
+        76,
+        261
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.3419623076915741,
+      "bbox": [
+        0,
+        33,
+        93,
+        294
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.31664204597473145,
+      "bbox": [
+        419,
+        121,
+        514,
+        234
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.2876300513744354,
+      "bbox": [
+        404,
+        127,
+        640,
+        228
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.27422353625297546,
+      "bbox": [
+        467,
+        7,
+        558,
+        70
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.2546408772468567,
+      "bbox": [
+        144,
+        0,
+        228,
+        93
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.25173771381378174,
+      "bbox": [
+        8,
+        480,
+        38,
+        509
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\000825_jpg.rf.a8o64H0SNwMod72o2BPh_detected.jpg",
+    "heatmap_image": "outputs\\000825_jpg.rf.a8o64H0SNwMod72o2BPh_heatmap.jpg"
+  }
+}

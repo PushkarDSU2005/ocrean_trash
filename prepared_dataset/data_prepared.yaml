@@ -1,0 +1,17 @@
+path: C:/Users/Pushkar/OneDrive/Documents/Advaya ocean trash/prepared_dataset
+train: C:/Users/Pushkar/OneDrive/Documents/Advaya ocean trash/prepared_dataset/train/images
+val: C:/Users/Pushkar/OneDrive/Documents/Advaya ocean trash/prepared_dataset/valid/images
+test: C:/Users/Pushkar/OneDrive/Documents/Advaya ocean trash/prepared_dataset/test/images
+nc: 6
+names:
+- boat
+- bottle
+- can
+- fish
+- plastic bag
+- trash
+used_existing_splits: false
+split_counts:
+  train: 501
+  val: 63
+  test: 63

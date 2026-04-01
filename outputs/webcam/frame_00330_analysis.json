@@ -1,0 +1,42 @@
+{
+  "analysis": {
+    "total_detections": 1,
+    "waste_count": 1,
+    "class_counts": {
+      "bottle": 1
+    },
+    "waste_class_counts": {
+      "bottle": 1
+    },
+    "context_class_counts": {},
+    "image_area": 307200,
+    "density": 3.26e-06,
+    "density_per_mp": 3.26,
+    "pollution_level": "Low",
+    "risk_level": "Low",
+    "dominant_waste_class": "bottle",
+    "average_confidence": 0.3694,
+    "insights": [
+      "Area shows limited visible waste, but continued monitoring is recommended."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.36944493651390076,
+      "bbox": [
+        4,
+        334,
+        231,
+        477
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\webcam\\frame_00330_detected.jpg",
+    "heatmap_image": "outputs\\webcam\\frame_00330_heatmap.jpg"
+  }
+}

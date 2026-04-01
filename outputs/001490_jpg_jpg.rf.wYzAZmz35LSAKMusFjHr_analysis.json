@@ -1,0 +1,83 @@
+{
+  "analysis": {
+    "total_detections": 4,
+    "waste_count": 4,
+    "class_counts": {
+      "plastic bag": 2,
+      "bottle": 1,
+      "trash": 1
+    },
+    "waste_class_counts": {
+      "plastic bag": 2,
+      "bottle": 1,
+      "trash": 1
+    },
+    "context_class_counts": {},
+    "image_area": 409600,
+    "density": 9.77e-06,
+    "density_per_mp": 9.77,
+    "pollution_level": "Low",
+    "risk_level": "High",
+    "dominant_waste_class": "plastic bag",
+    "average_confidence": 0.3695,
+    "insights": [
+      "Plastic debris is the dominant visible waste type.",
+      "Severe waste accumulation detected in the monitored area."
+    ],
+    "summary": "Area shows limited visible waste, but continued monitoring is recommended."
+  },
+  "detections": [
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.4536377191543579,
+      "bbox": [
+        210,
+        257,
+        260,
+        315
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 1,
+      "class_name": "bottle",
+      "confidence": 0.3906610310077667,
+      "bbox": [
+        270,
+        183,
+        324,
+        223
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.38287124037742615,
+      "bbox": [
+        406,
+        0,
+        637,
+        111
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 4,
+      "class_name": "plastic bag",
+      "confidence": 0.25077024102211,
+      "bbox": [
+        201,
+        250,
+        270,
+        318
+      ],
+      "is_waste": true
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\001490_jpg_jpg.rf.wYzAZmz35LSAKMusFjHr_detected.jpg",
+    "heatmap_image": "outputs\\001490_jpg_jpg.rf.wYzAZmz35LSAKMusFjHr_heatmap.jpg"
+  }
+}

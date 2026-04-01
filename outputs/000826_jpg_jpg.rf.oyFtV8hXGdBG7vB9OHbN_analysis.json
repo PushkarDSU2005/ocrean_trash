@@ -1,0 +1,141 @@
+{
+  "analysis": {
+    "total_detections": 9,
+    "waste_count": 7,
+    "class_counts": {
+      "trash": 7,
+      "boat": 2
+    },
+    "waste_class_counts": {
+      "trash": 7
+    },
+    "context_class_counts": {
+      "boat": 2
+    },
+    "image_area": 409600,
+    "density": 1.709e-05,
+    "density_per_mp": 17.09,
+    "pollution_level": "Medium",
+    "risk_level": "High",
+    "dominant_waste_class": "trash",
+    "average_confidence": 0.4267,
+    "insights": [
+      "Severe waste accumulation detected in the monitored area."
+    ],
+    "summary": "Area shows moderate marine pollution and should be prioritized for cleanup."
+  },
+  "detections": [
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.684097945690155,
+      "bbox": [
+        199,
+        494,
+        283,
+        536
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.5941659808158875,
+      "bbox": [
+        358,
+        510,
+        420,
+        559
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.5471224784851074,
+      "bbox": [
+        321,
+        470,
+        346,
+        509
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.4686042368412018,
+      "bbox": [
+        291,
+        361,
+        405,
+        460
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.467296302318573,
+      "bbox": [
+        339,
+        360,
+        407,
+        425
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.29445138573646545,
+      "bbox": [
+        154,
+        460,
+        192,
+        499
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.26894065737724304,
+      "bbox": [
+        39,
+        0,
+        471,
+        237
+      ],
+      "is_waste": false
+    },
+    {
+      "class_id": 5,
+      "class_name": "trash",
+      "confidence": 0.2623583972454071,
+      "bbox": [
+        433,
+        488,
+        506,
+        616
+      ],
+      "is_waste": true
+    },
+    {
+      "class_id": 0,
+      "class_name": "boat",
+      "confidence": 0.25313377380371094,
+      "bbox": [
+        28,
+        0,
+        370,
+        311
+      ],
+      "is_waste": false
+    }
+  ],
+  "saved_files": {
+    "annotated_image": "outputs\\000826_jpg_jpg.rf.oyFtV8hXGdBG7vB9OHbN_detected.jpg",
+    "heatmap_image": "outputs\\000826_jpg_jpg.rf.oyFtV8hXGdBG7vB9OHbN_heatmap.jpg"
+  }
+}
